@@ -1,0 +1,5 @@
+-fixed some apps was not able to access storage
+-enabled FUSE
+-reduced the size of the zip && switch from full gapps to core
+-updated kernel to 4.14.341
+-april security patch
