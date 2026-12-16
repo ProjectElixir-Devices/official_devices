@@ -1,0 +1,18 @@
+- Introducing Project Elixir now based on Android 15 シ
+- Merged latest Security patch from Google
+- CTS and play integrity passes and banking apps are working fine
+- Exclusive : Added Revamped Automated depth clocks
+- Exclusive : Automatic depth clock: No need to set subject separately
+- Exclusive : Re-Designed Whole UI adapt for Android 15
+- Exclusive: Essence: Add randomization support for udfps animation
+- Exclusive : Added few more depth clock styling like HyperOS [wip]
+- Circle to search works by default
+- Essence: Added Battery style options
+- Added App lock and face unlock
+- Essence: Add monet customization with granular control over shades
+- Essence: Add status bar lyric
+- Added a lot of basic options for statusbar, qs, lockscreen
+- Added theming section for icon, font, slider, etc
+- Default launcher is Pixel launcher
+- Added a hell lot of stuff checkout full changelog
+- Much More, Try by yourself

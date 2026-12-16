@@ -1,0 +1,15 @@
+{
+    "error": false,
+    "filename": "ProjectElixir_4.2_arm64_bgN-14.0-20240414-0247-OFFICIAL.img.xz",
+    "datetime": 1713064298,
+    "size": 1419937308,
+    "url": "https://private.projectelixiros.com/Private/fourteen/arm64_bgN/ProjectElixir_4.2_arm64_bgN-14.0-20240414-0247-OFFICIAL.img.xz",
+    "filehash": "a0de4611193531a5a6df5b28b2dc0a8b",
+    "version": "14.0",
+    "id": "bc750032f8c8bf69fe76a04a081b7c3a2a334b199efe7a964b130ea32a797d0c",
+    "tg_username": "universalgsi",
+    "device_name": "Generic System Image",
+    "device": "gsi",
+    "xda_thread": "https://xdaforums.com/t/gsi-14-0-gsi-project-elixir-official-stable-aosp.4650522/",
+    "is_active": true
+}
