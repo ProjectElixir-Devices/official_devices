@@ -1,0 +1,14 @@
+### Project Elixir for Redmi 12 5G/POCO M6 Pro 5G/Redmi Note 12R (Sky) Changelogs
+
+### v6.6 Sky
+
+- Initial Release
+
+-Switched to OSS Kernel
+-Allow more cached apps in background
+-Fixed screen recording lag
+-Increased SurfaceFlinger minimum uclamp to ~32.5%
+-Disabled high-performance transitions
+-Updated SurfaceFlinger duration to 15.6ms
+-Increased CPU boost duration from 120ms to 200ms
+-Downscaled task snapshots to 80%

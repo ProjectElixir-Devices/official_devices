@@ -1,0 +1,15 @@
+- Introducing Project Elixir now based on Android 16 シ
+- Merged latest Security patch from Google
+- CTS and play integrity passes and banking apps are working fine
+- Exclusive : Added Revamped Automated depth clocks
+- Exclusive : Automatic depth clock: No need to set subject separately
+- Exclusive :Re-Designed Whole UI adapt for Android 16
+- Added brand new QS panel based on Android 16
+- Added Re-Designed Volume Panel
+- Added support for Sidebar & LMOFreeform service
+- Added App lock and face unlock
+- Added a lot of basic options for statusbar, qs, lockscreen
+- Added theming section for icon, font, slider, etc
+- Added Re-Designed Seekbar
+- Added a hell lot of stuff checkout full changelog
+- Much More, Try by yourself
