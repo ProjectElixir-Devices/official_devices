@@ -1,0 +1,65 @@
+name: Pull Request Notifier (Hardened)
+
+on:
+  pull_request_target:
+    types:
+      - opened
+
+permissions:
+  contents: read
+
+jobs:
+  pull_req:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify Private Group Safely (JSON API + HTML Escaping)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          PRIV_CHAT_ID: ${{ secrets.PRIV_CHAT_ID }}
+          REPO_NAME: ${{ github.repository }}
+          PR_ACTOR: ${{ github.actor }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          python3 - <<'PY'
+          import html, json, os, urllib.request
+
+          token = os.environ.get("BOT_TOKEN", "").strip()
+          chat_id = os.environ.get("PRIV_CHAT_ID", "").strip()
+          if not token or not chat_id:
+              print("BOT_TOKEN or PRIV_CHAT_ID not configured; skipping.")
+              raise SystemExit(0)
+
+          repo = html.escape(os.environ.get("REPO_NAME", ""))
+          actor = html.escape(os.environ.get("PR_ACTOR", ""))
+          number = html.escape(os.environ.get("PR_NUMBER", ""))
+          title = html.escape(os.environ.get("PR_TITLE", "")[:200])
+          pr_url = os.environ.get("PR_URL", "")
+          if not pr_url.startswith("https://github.com/"):
+              raise SystemExit("Blocked unexpected PR_URL")
+
+          text = (
+              "#PULL_REQ\n"
+              f"<b>New Pull Request #{number} at</b> <a href=\"https://github.com/{repo}\">{repo}</a>\n"
+              f"<b>Title:</b> <code>{title}</code>\n"
+              f"<b>User:</b> <a href=\"https://github.com/{actor}\">{actor}</a>\n"
+              f"<b>Pull Req URL:</b> <a href=\"{html.escape(pr_url, quote=True)}\">Here</a>"
+          )
+
+          payload = json.dumps({
+              "chat_id": chat_id,
+              "parse_mode": "HTML",
+              "text": text,
+              "disable_web_page_preview": True,
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=payload,
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print("Telegram response:", resp.status)
+          PY
