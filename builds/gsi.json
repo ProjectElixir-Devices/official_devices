@@ -1,0 +1,15 @@
+{
+    "error": false,
+    "filename": "ProjectElixir_3.13_arm64_bgN-13.0-20231105-0917-OFFICIAL.img.xz",
+    "datetime": 1699178686,
+    "size": 1417411928,
+    "url": "https://private.projectelixiros.com/thirteen/gsi/ProjectElixir_3.13_arm64_bgN-13.0-20231105-0917-OFFICIAL.img.xz",
+    "filehash": "8e01b48825405f43574b5c9a50b161fe",
+    "version": "13.0",
+    "id": "72d06ed5b78a171280ff1d0643e1c61d371edc6b527e311b3be5f3305c5d42f9",
+    "tg_username": "universalgsi",
+    "device_name": "Generic System Image",
+    "device": "gsi",
+    "xda_thread": "https://forum.xda-developers.com/t/gsi-rom-project-elixir-3-5-android-13-0-aosp-official-13-01-2023.4541063/",
+    "is_active": true
+}
