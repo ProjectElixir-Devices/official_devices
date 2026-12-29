@@ -1,13 +1,5 @@
-===============================================
-Project Elixir v7.0 — Android 17 Initial Release
-===============================================
-
-Device: Generic System Image (GSI) (gsi)
-
-Device Changelog:
-• Initial official Project Elixir v7.0 (Android 17) bringup.
-• Synced latest device tree, vendor blobs, and kernel upstream fixes.
-• Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
-• Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
-• Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
-• Clean flash is mandatory for the initial Android 17 build.
+- Initial official Project Elixir v7.0 (Android 17) Generic System Image release.
+- Updated Treble/VNDK compatibility layers and dynamic partition overlays for Android 17.
+- Includes Material 3 Expressive UI, Brew Launcher, Muzo Hi-Fi, and Elixir Security Shield.
+- Tuned display, audio routing, and thermal defaults for broad A/B Treble hardware support.
+- Clean flash (Format Data) is mandatory when upgrading to Android 17.

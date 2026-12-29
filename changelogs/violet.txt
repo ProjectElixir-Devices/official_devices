@@ -1,13 +1,5 @@
-===============================================
-Project Elixir v7.0 — Android 17 Initial Release
-===============================================
-
-Device: Redmi Note 7 Pro (violet)
-
-Device Changelog:
-• Initial official Project Elixir v7.0 (Android 17) bringup.
-• Synced latest device tree, vendor blobs, and kernel upstream fixes.
-• Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
-• Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
-• Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
-• Clean flash is mandatory for the initial Android 17 build.
+- Initial official Project Elixir v7.0 (Android 17) bringup.
+- Shipped VantomKernel 4.14.357 tuned with UCLAMP, PSI, EROFS, and ADPF 1.71GHz touch boost.
+- MIUI Camera and latest regional firmware pre-included (no separate firmware flash required).
+- Enabled KawaseDarkmoon single-pass blur, early-boot eMMC read-ahead, and faster bootanimation handoff.
+- Retrofit Dynamic Partitions recovery and clean flash are mandatory for the initial Android 17 build.

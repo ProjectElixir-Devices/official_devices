@@ -1,13 +1,6 @@
-===============================================
-Project Elixir v7.0 — Android 17 Initial Release
-===============================================
-
-Device: Redmi Note 12 Pro Speed / POCO X5 Pro 5G (redwood)
-
-Device Changelog:
-• Initial official Project Elixir v7.0 (Android 17) bringup.
-• Synced latest device tree, vendor blobs, and kernel upstream fixes.
-• Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
-• Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
-• Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
-• Clean flash is mandatory for the initial Android 17 build.
+- Initial official Project Elixir v7.0 (Android 17) bringup.
+- Synced latest device tree, vendor blobs, and kernel upstream fixes.
+- Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
+- Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
+- Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
+- Clean flash is mandatory for the initial Android 17 build.

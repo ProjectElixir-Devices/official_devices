@@ -1,13 +1,5 @@
-===============================================
-Project Elixir v7.0 — Android 17 Initial Release
-===============================================
-
-Device: Nothing Phone (1) (Spacewar)
-
-Device Changelog:
-• Initial official Project Elixir v7.0 (Android 17) bringup.
-• Synced latest device tree, vendor blobs, and kernel upstream fixes.
-• Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
-• Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
-• Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
-• Clean flash is mandatory for the initial Android 17 build.
+- Initial official Project Elixir v7.0 (Android 17) bringup.
+- Synced latest device tree, Glyph/hardware overlays, vendor blobs, and kernel upstream fixes.
+- Improved display refresh smoothness, HBM behavior, and biometric unlock responsiveness.
+- Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
+- Clean flash is mandatory for the initial Android 17 build.

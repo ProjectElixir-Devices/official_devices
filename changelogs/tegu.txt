@@ -1,0 +1,6 @@
+- Initial official Project Elixir v7.0 (Android 17) bringup based on LineageOS 24.0.
+- Synced latest Pixel device tree, vendor blobs, and kernel upstream fixes.
+- Adapted Expressive Pixel Parts hub with live battery telemetry, Auto HBM, Saturation, and Pixel Torch controls.
+- Tuned thermal and Elixir Pulse power profiles for balanced daily efficiency and sustained performance.
+- Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
+- Clean flash is mandatory for the initial Android 17 build.
